@@ -23,7 +23,13 @@ Thumbs.db
 # Build artifacts
 dist/
 build/
+.next/
+node_modules/
+*.tsbuildinfo
 
 # Project-local files
 TOPROMPT.md
 audit/
+
+# Local environment
+.env*.local
